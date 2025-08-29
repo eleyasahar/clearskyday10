@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather-Radar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2g+W+I2K9S6Q2S+J1v/t+gB+F2C4n0j/kYw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <input type="checkbox" name="" id="chk1">
+        <div class="logo">
+            <img src="assets/images/logo.png" alt="ailogo">
+        </div>
+        <div class="search-box">
+            <form action="#">
+                <input type="text" name="search" id="srch" placeholder="Weather in">
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </form>
+        </div>
+        <div class="menu">
+            <label for="chk1">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+        </div>
+    </header>
+    <br><br><br><br><br><br><br>
+
+    <main>
+        <div class="grid-container top-cities-grid">
+            <div class="item">
+                <span>Delhi</span>
+                <span>34°</span>
+            </div>
+            <div class="item">
+                <span>Mumbai</span>
+                <span>25°</span>
+            </div>
+            <div class="item">
+                <span>Bengaluru</span>
+                <span>45°</span>
+            </div>
+            <div class="item">
+                <span>Chennai</span>
+                <span>25°</span>
+            </div>
+        </div>
+        
+        <div class="main-content-grid">
+            <div class="content-box content-1">
+                <div class="text-content">
+                    <h2>Jammu and Kashmir</h2>
+                    <p>
+                        <span>Many Dead in <br> Landslide After <br>heavy Rain</span>
+                    </p>
+                </div>
+            </div>
+            
+            <div class="content-box box-weather-radar">
+                <div class="box-header">
+                    <h2>Weather Radar</h2>
+                    <i class="fa-solid fa-share-nodes"></i>
+                </div>
+                <div class="map-placeholder">
+                    </div>
+                <div class="map-controls">
+                    <button>now</button>
+                    <button>today</button>
+                    <button>tomorrow</button>
+                    <i class="fa-solid fa-play"></i>
+                </div>
+            </div>
+
+            <div class="content-box box-news">
+                <div class="box-header">
+                    <h2>Top News</h2>
+                    <i class="fa-solid fa-share-nodes"></i>
+                </div>
+                <div class="news-item main-news">
+                    <img src="assets/images/bg2.jpg" alt="Ganesh Chaturthi">
+                    <div class="news-text-overlay">
+                        <p>Ganesh Chaturthi: Rainy celebrations!</p>
+                    </div>
+                </div>
+                <div class="news-item rainy-day-weather">
+                    <p class="news-tag">Rainy Day Weather</p>
+                    <p class="news-title">Share Your Festive Moments with Us</p>
+                </div>
+                <a href="#" class="more-news-link">More News ></a>
+            </div>
+
+            <div class="content-box box-forecast-map">
+                <h2>Forecast Map</h2>
+                <i class="fa-solid fa-share-nodes"></i>
+                <img src="assets/images/bg4.jpeg" style="height: 400px; width: 700px; ">
+            </div>
+            <div class="content-box box-temp-radar">
+                <h2>Temperature Radar</h2>
+                <i class="fa-solid fa-share-nodes"></i>
+                <img src="assets/images/img5.webp" style="height: 400px; width: 500px; ">
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="logo-1"><img src="assets/images/logo.png"></div>
+        <link href="www.clearsky.in">www.clearsky.in</link>
+        <P>Privacy Police Legal Info Accessibility Statement</P>
+    </footer>
+</body>
+</html>
